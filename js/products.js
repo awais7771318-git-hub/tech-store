@@ -5,5 +5,6 @@ const products = [
   { id: 3, name: "Wireless Mouse", price: 2500,  img: "images/mouse.png" },
   { id: 4, name: "Keyboard",       price: 3200,  img: "images/keyboard.png" },
   { id: 5, name: "USB Drive 64 GB", price: 1800, img: "images/usb.png" },
-  { id: 6, name: "HD Webcam",      price: 6000,  img: "images/webcam.png" }
+  { id: 6, name: "HD Webcam",      price: 6000,  img: "images/webcam.png" },
+  { id: 7, name: "Phone Charger", price: 1500, img: "images/usb.png" }
 ];
