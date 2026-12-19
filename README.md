@@ -8,7 +8,7 @@ CS-181L ICT Lab Project, Fall 2026 – BSCYFS 1-A, Air University
 | Name | Reg No | Role |
 |------|--------|------|
 | Muhammad Awais | 2603422 | Shop page, cart and GitHub setup |
-| MEMBER 2 NAME | MEMBER 2 REG NO | Home page and design |
+| Haider Ali | 2603458 | Home page and design |
 
 ## Features
 - Product cards generated from a JavaScript array
